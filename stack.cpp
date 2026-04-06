@@ -6,7 +6,7 @@ int top = -1;
 
 void push(int val){
     if(top == SIZE -1){
-        cout << "stack overflow.";
+        cout << "stack overflow.";              
         return;
     }
     top++;
